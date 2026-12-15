@@ -1,10 +1,10 @@
 # Fibe OAuth Service
 
-Open-source provider sign-in service for [Fibe](https://whats.fibe.gg) — a strictly self-hosted platform for Docker Compose Playgrounds and 24/7 Cloud Agents on your own hardware.
+Open-source provider sign-in service for [Fibe](https://fibe.gg) — a strictly self-hosted platform for Docker Compose Playgrounds and 24/7 Cloud Agents on your own hardware.
 
 `fibe-oauth` lets your self-hosted Fibe Agents connect to Gemini, Antigravity, and OpenAI Codex using the AI subscriptions you already pay for, without copying raw API keys. It runs as a small Node.js HTTP service that owns OAuth browser/device flows requiring runtime CLIs; when unavailable, OAuth setup for those providers is unavailable.
 
-**Links:** [What's Fibe](https://whats.fibe.gg) · [Ecosystem](https://whats.fibe.gg/ecosystem/) · [24/7 Cloud Agents](https://whats.fibe.gg/cloud-agents/) · [Early Access](https://whats.fibe.gg/early-access/)
+**Links:** [What's Fibe](https://fibe.gg) · [Ecosystem](https://fibe.gg/ecosystem/) · [24/7 Cloud Agents](https://fibe.gg/cloud-agents/) · [Early Access](https://fibe.gg/early-access/)
 
 Current providers:
 
