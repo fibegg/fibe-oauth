@@ -8,7 +8,7 @@ Open-source provider sign-in service for [Fibe](https://fibe.gg) — a strictly 
 
 Current providers:
 
-- `gemini`: runs `gemini -p ""` in an isolated temporary home and returns
+- `gemini`: runs `gemini --list-sessions` in an isolated temporary home and returns
   `.gemini/oauth_creds.json`.
 - `antigravity`: runs `agy --prompt=... --print-timeout 5m` in an isolated
   temporary home and returns generated `.gemini` credential files.
@@ -58,8 +58,8 @@ HTTP contract:
   JSON state.
 - `GET /v1/auth/sessions/:id?cursor=n` returns the current JSON state and any
   events after `n`.
-- `POST /v1/auth/sessions/:id/code` submits a Gemini OAuth code and returns the
-  current JSON state.
+- `POST /v1/auth/sessions/:id/code` submits a `gemini` or `antigravity` OAuth
+  code and returns HTTP `202` with the current JSON state.
 - `DELETE /v1/auth/sessions/:id` cancels an active auth session.
 
 Session state shape:
